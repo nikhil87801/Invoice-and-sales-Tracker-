@@ -25,14 +25,14 @@ A simple desktop invoice and sales tracking app for a small trading business, wr
 ## Run
 
 ```
-python invoice_app.py
+python invoice.py
 ```
 
-Mac/Linux: `python3 invoice_app.py`
+Mac/Linux: `python3 invoice.py`
 
 ## First-time setup
 
-1. Copy `config_example.py` to `config.py` and enter your company details (`COMPANY`, `PHONE`, `EMAIL`, `PAN`, `ADDRESS`, `DEFAULT_DEPARTURE`, `INVOICE_PREFIX`, `VAT_RATE`). `config.py` stays on your computer and is never uploaded to GitHub.
+1. In `config.py` and enter your company details (`COMPANY`, `PHONE`, `EMAIL`, `PAN`, `ADDRESS`, `DEFAULT_DEPARTURE`, `INVOICE_PREFIX`, `VAT_RATE`). `config.py` stays on your computer and is never uploaded to GitHub.
 2. Start the app. The default admin password is `admin123`. **Change it right away** in Admin Panel > Change Password.
 3. Add your items and companies in the Admin Panel, then start billing.
 
